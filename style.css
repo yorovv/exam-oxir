@@ -51,4 +51,54 @@ margin-right: 50px;
 .div1{
     max-width: 1200px;
     margin: auto;
+    padding-top: 100px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.container{
+    background-color: #F5F4FF;
+    max-width: 1300px;
+    margin: auto;
+    margin-top: 30px;
+}
+.border{
+    border-radius: 18px;
+    width: 250px;
+    height: 40px;
+    background-color: #E8E5FB;
+    border-bottom-left-radius: 62px;
+    display: flex;
+    justify-content: start;
+    
+}
+.border2{
+    width: 200px;
+    height: 40px;
+    border-radius: 18px;
+    background-color: #5B45FF;
+     border-bottom-left-radius: 402px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     margin-left: -35px;
+     border-top-right-radius: 300px;
+}
+.borderho{
+    display: flex;
+    padding-top: 50px;
+}
+.var1{
+    border-radius: 8px;
+    width: 250px;
+    height: 60px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.variant{
+    display: flex;
+    justify-content: space-evenly;
+    max-width: 1200px;
+    margin: auto;
 }
