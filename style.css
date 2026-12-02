@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: Century Gothic Bold;
+}
+header{
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+    padding-top: 50px;
+    
+    
+}
+.img{
+display: flex;
+gap: 5px;
+margin-right: 50px;
+}
+.vk{
+    
+    border: 2px solid #E1DEFC;
+    border-radius: 12px;
+    width: 30px;
+    height: 30px;
+    background-color: white;
+   
+
+}
+.border{
+    display: flex;
+    width: 200px;
+    height: 40px;
+    background-color: #2DBC7C;
+    border-radius: 12px;
+    border-bottom-left-radius: 32px;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+    gap: 10px;
+    
+}
+.vr{
+    display: flex;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: auto;
+}
+.div1{
+    max-width: 1200px;
+    margin: auto;
+}
