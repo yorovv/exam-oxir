@@ -29,7 +29,7 @@ margin-right: 50px;
    
 
 }
-.border{
+.border1{
     display: flex;
     width: 200px;
     height: 40px;
@@ -42,6 +42,8 @@ margin-right: 50px;
     gap: 10px;
     
 }
+
+
 .vr{
     display: flex;
     justify-content: space-around;
@@ -66,13 +68,16 @@ margin-right: 50px;
     width: 250px;
     height: 40px;
     background-color: #E8E5FB;
-    border-bottom-left-radius: 62px;
+   
     display: flex;
     justify-content: start;
+    align-items: center;
+     border-top-right-radius: 300px;
+     border-bottom-left-radius: 402px;
     
 }
 .border2{
-    width: 200px;
+    width: 250px;
     height: 40px;
     border-radius: 18px;
     background-color: #5B45FF;
@@ -101,4 +106,192 @@ margin-right: 50px;
     justify-content: space-evenly;
     max-width: 1200px;
     margin: auto;
+}
+.tell{
+    display: none;
+    
+}
+.icon{
+    display: none;
+}
+.div2{
+max-width: 1200px;
+margin: auto;
+padding-top: 100px;
+
+}
+.div22{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 100px;
+}
+.bordercha{
+    border-radius: 4px;
+    width: 200px;
+    height: 150px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bors{
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+}
+.rost1{
+   margin-right: 100px;
+}
+.bajo{
+    display: none;
+}
+.div4{
+    max-width: 1200px;
+    margin: auto;
+}
+.ds{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 30px;
+}
+.dr{
+   display: flex;
+   flex-wrap: wrap;
+   gap: 100px;
+   align-items: center;
+   justify-content: center;
+   margin-top: 100px;
+   
+   
+}
+@media(max-width:550px){
+
+
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+    }
+
+    header {
+        width: 100%;
+       
+       display: flex;
+       justify-content: space-evenly;
+       margin-left: 20px;
+       
+       
+        
+     
+    }
+    
+    .img{
+        display: none ;
+    }
+    .border1{
+        display: none;
+    }
+    .h{
+        display: none;
+    }
+    .vr{
+        display: none;
+    }
+    .div1{
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .img1{
+        max-width: 100%;
+        height: auto;
+    }
+    .borderho{
+
+        display: flex;
+        flex-direction:column ;
+    justify-content: center;
+        align-items: center;
+        row-gap: 20px;
+        padding: 40px;
+    }
+    .variant{
+        display: flex;
+        flex-wrap: wrap;
+        
+       font-size: 15px;
+       margin-top: 20px;
+       row-gap: 20px;
+        
+    }
+    .chap{
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        padding: 40px;
+
+    }
+    .rost{
+        margin-top: 20px;
+    }
+    .tell{
+        width: 100%;
+       
+        border-radius: 50px;
+        background-color: #2DBC7C;
+        width: 70px;
+        height: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-top-left-radius: 1000px;
+        border-bottom-right-radius: 500px;
+        margin-right: 10px;
+    }
+    .icon{
+         width: 100%;
+       
+        border-radius: 100px;
+        background-color: #FFCF3C;
+        width: 70px;
+        height: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-top-right-radius: 1000px;
+         border-bottom-left-radius: 500px;
+        margin-right: 20px;
+      
+    }
+    .p{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+     
+      
+      
+    }
+    .border2{
+        margin-left: 10px;
+    }
+    .div2{
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+
+    }
+    .bajo{
+        display: block;
+        width: 100%;
+        padding: 20px;
+        margin-left: 40px;
+    }
 }
