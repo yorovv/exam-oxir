@@ -4,13 +4,15 @@
 }
 body{
     font-family: Century Gothic Bold;
+    background-color: #F5F4FF;
 }
 header{
-    max-width: 1200px;
+    max-width: 1300px;
     margin: auto;
     display: flex;
     justify-content: space-around;
     padding-top: 50px;
+    background-color: white;
     
     
 }
@@ -47,8 +49,10 @@ margin-right: 50px;
 .vr{
     display: flex;
     justify-content: space-around;
-    max-width: 1200px;
+    max-width: 1300px;
     margin: auto;
+    background-color: white;
+    height: 50px;
 }
 .div1{
     max-width: 1200px;
