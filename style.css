@@ -273,6 +273,27 @@ line-height: 1.5;
     align-items: center;
     justify-content: center;
 }
+.div66{
+    background-color: #EF6A62;
+    margin-top:100px ;
+}
+.border333{
+    background-color: #FFCF3C;
+}
+footer{
+    max-width: 1300px;
+    margin: auto;
+    height: 100px;
+    background-color: #6D698C;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+
+}
+.img11{
+    background-color: #6D698C;
+    margin-left: 200px;
+}
 .karobkahos{
     display: flex;
     flex-wrap: wrap;
@@ -281,6 +302,10 @@ line-height: 1.5;
     gap: 40px;
     row-gap: 30px;
     margin-top: 150px;
+}
+.vk1{
+    background-color: #6D698C;
+    color: white;
 }
 @media(max-width:550px){
 
