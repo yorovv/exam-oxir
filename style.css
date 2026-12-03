@@ -166,6 +166,24 @@ padding-top: 100px;
    
    
 }
+.div5{
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+.chap2{
+    margin: 50px 40px;
+    row-gap: 30px;
+   position: relative;
+   left: 150px;
+   top: 40px;
+}
+.rost2{
+margin-left: -36px;
+margin-right: 70px;
+}
 @media(max-width:550px){
 
 
