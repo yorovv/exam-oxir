@@ -244,6 +244,25 @@ margin: 30px 0px;
      border-bottom-left-radius: 202px;
        border-top-right-radius: 200px;
 }
+.div8{
+    max-width: 1200px;
+    margin: auto;
+    border-radius: 8px;
+    border-bottom-right-radius: 200px;
+    width: 1000px;
+    height: 500px;
+    background-color: #EAE7FF;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 70px;
+    align-items: center;
+    margin-top: 100px;
+}
+.rost4{
+width: 430px;
+line-height: 1.5;
+
+}
 @media(max-width:550px){
 
 
